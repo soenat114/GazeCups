@@ -4,4 +4,6 @@ This project is a 3D shell game that uses eye tracking and facial gestures for h
 
 Game Demo: https://soenat114.github.io/GazeCups/
 
+HCI Final Presentation: https://youtu.be/ktInPf4rYMY
+
 <img width="3787" height="1547" alt="image" src="https://github.com/user-attachments/assets/d9733492-8afd-4545-b0b6-faed3bca2d11" />
